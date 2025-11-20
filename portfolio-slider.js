@@ -109,8 +109,9 @@ document.addEventListener('DOMContentLoaded', () => {
     timer = setInterval(next, 8000)
   }
 
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
   requestAnimationFrame(() => render())
-  reset()
+  if (!prefersReduced) reset()
 
   window.addEventListener('resize', () => {
     width = slider.clientWidth
@@ -118,5 +119,27 @@ document.addEventListener('DOMContentLoaded', () => {
   })
 
   slider.addEventListener('mouseenter', () => clearInterval(timer))
-  slider.addEventListener('mouseleave', reset)
+  slider.addEventListener('mouseleave', () => { if (!prefersReduced) reset() })
+  slider.addEventListener('touchstart', () => clearInterval(timer))
+  slider.addEventListener('touchend', () => { if (!prefersReduced) reset() })
+  // Touch swipe navigation
+  let sx = 0, sy = 0, moved = false
+  const THRESH = 24
+  slider.addEventListener('touchstart', e => {
+    const t = e.changedTouches[0]
+    sx = t.clientX; sy = t.clientY; moved = false
+  }, { passive: true })
+  slider.addEventListener('touchmove', () => { moved = true }, { passive: true })
+  slider.addEventListener('touchend', e => {
+    const t = e.changedTouches[0]
+    const dx = t.clientX - sx
+    const dy = t.clientY - sy
+    if (moved && Math.abs(dx) > Math.abs(dy) && Math.abs(dx) > THRESH) {
+      if (dx < 0) next(); else prev(); reset()
+    }
+  })
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) clearInterval(timer)
+    else if (!prefersReduced) reset()
+  })
 })

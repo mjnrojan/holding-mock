@@ -1,14 +1,12 @@
 window.BRAND_LOGOS = [
-  { name: 'IBTIKAR', image: 'assets/logos/ibtikar.svg' },
-  { name: 'ITQAN', image: 'assets/logos/itqan.svg' },
-  { name: 'GMSC', image: 'assets/logos/gmsc.svg' },
-  { name: 'GANS', image: 'assets/logos/gans.svg' },
-  { name: '3DIMENSIONS', image: 'assets/logos/3dimensions.svg' },
-  { name: 'NOVA', image: 'assets/logos/nova.svg' },
-  { name: 'ORBIT', image: 'assets/logos/orbit.svg' },
-  { name: 'ATLAS', image: 'assets/logos/atlas.svg' },
-  { name: 'PIONEER', image: 'assets/logos/pioneer.svg' },
-  { name: 'VERTEX', image: 'assets/logos/vertex.svg' },
-  { name: 'LUMEN', image: 'assets/logos/lumen.svg' },
-  { name: 'QUANTA', image: 'assets/logos/quanta.svg' }
+  { name: 'Casambi', image: 'assets/logos/casambi.webp' },
+  { name: 'DALI', image: 'assets/logos/dali.webp' },
+  { name: 'IALD', image: 'assets/logos/iald.webp' },
+  { name: 'IES', image: 'assets/logos/ies.webp' },
+  { name: 'Kane', image: 'assets/logos/kane.webp' },
+  { name: 'Lighting Council', image: 'assets/logos/lighting-council.webp' },
+  { name: 'Merirade', image: 'assets/logos/merirade-1.webp' },
+  { name: 'Meriton', image: 'assets/logos/meriton.webp' },
+  { name: 'NSW Government', image: 'assets/logos/nsw-govermnet.webp' },
+  { name: 'Toga', image: 'assets/logos/toga.webp' }
 ]

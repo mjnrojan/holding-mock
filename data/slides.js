@@ -1,7 +1,7 @@
 window.HERO_SLIDES = [
-  { image: 'assets/hero-background.jpg', title: 'Fuelling the transformative power of technology', link: 'page.html?title=Technology' },
-  { image: 'assets/hero-background.jpg', title: 'Driving performance, delivering growth', link: 'page.html?title=Driving%20Performance' },
-  { image: 'assets/hero-background.jpg', title: 'Innovating across sectors', link: 'page.html?title=Innovation' },
-  { image: 'assets/hero-background.jpg', title: 'Sustainable impact at scale', link: 'page.html?title=Sustainable%20Impact' },
-  { image: 'assets/hero-background.jpg', title: 'Investing in innovation', link: 'page.html?title=Investing%20in%20innovation' }
+  { image: 'assets/images/Skyline-hero.webp', title: 'Building tomorrow’s skyline', link: 'page.html?title=Our%20Portfolio' },
+  { image: 'assets/images/modern-equipped-computer-lab.webp', title: 'Technology that empowers', link: 'page.html?title=Technology' },
+  { image: 'assets/images/pointing-sketch.webp', title: 'Blueprints to reality', link: 'page.html?title=Construction' },
+  { image: 'assets/images/Team.webp', title: 'People at the heart', link: 'page.html?title=Careers' },
+  { image: 'assets/images/Lobby.webp', title: 'Spaces that inspire', link: 'page.html?title=Real%20Estate' }
 ]

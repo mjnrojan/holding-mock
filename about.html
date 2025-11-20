@@ -7,31 +7,20 @@
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
     <script defer src="menu.js"></script>
+    <script defer src="data/culture.js"></script>
     <script defer src="portfolio-slider.js"></script>
+    <script defer src="data/about-hero.js"></script>
     <script defer src="slider.js"></script>
-    <script>
-      window.HERO_SLIDES = [
-        { image: 'assets/hero-background.jpg', title: 'Creating Sustainable Value', link: 'page.html?title=Creating%20Sustainable%20Value' },
-        { image: 'assets/hero-background.jpg', title: 'Investing with vision, powering growth', link: 'page.html?title=Investing%20with%20vision' },
-        { image: 'assets/hero-background.jpg', title: 'Looking ahead to fuel innovation', link: 'page.html?title=Innovation' }
-      ]
-      window.PORTFOLIO_SLIDES = [
-        { id: 'collaborative', title: 'Collaborative', description: 'Through open communication and diverse perspectives, we foster teamwork.', image: 'assets/hero-background.jpg', link: 'page.html?title=Collaborative' },
-        { id: 'trusted', title: 'Trusted', description: 'We build enduring relationships grounded in integrity and accountability.', image: 'assets/hero-background.jpg', link: 'page.html?title=Trusted' },
-        { id: 'insightful', title: 'Insightful', description: 'We apply expertise and data-led thinking to drive smarter decisions.', image: 'assets/hero-background.jpg', link: 'page.html?title=Insightful' },
-        { id: 'adaptable', title: 'Adaptable', description: 'We embrace change to unlock opportunity and deliver value.', image: 'assets/hero-background.jpg', link: 'page.html?title=Adaptable' }
-      ]
-    </script>
 </head>
 <body>
     <header class="site-header">
         <div class="container">
-            <div class="logo">HOLDING CO.</div>
+            <a href="index.html" class="logo" aria-label="Home">TOSICH HOLDING CO.</a>
             <nav class="main-nav" aria-label="Main">
                 <ul>
                     <li class="nav-item has-mega" data-panel="who"><button class="nav-link" type="button">Who We Are <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button></li>
                     <li class="nav-item has-mega" data-panel="what"><button class="nav-link" type="button">What We Do <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button></li>
-                    <li class="nav-item"><a href="page.html?title=Careers">Careers</a></li>
+                    <li class="nav-item"><a href="careers.html">Careers</a></li>
                 </ul>
             </nav>
             <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="mega-what"><span></span><span></span><span></span></button>
@@ -41,7 +30,7 @@
                 <div class="mega-group">
                     <div>
                         <div class="mega-title">Who We Are</div>
-                        <div class="mega-desc">We fuel innovation and <br>progress</div>
+                        <div class="mega-desc">We fuel innovation and <br>progress in the UAE</div>
                     </div>
                     <div>
                         <ul>
@@ -50,14 +39,14 @@
                             <li><a href="page.html?title=Governance">Governance</a></li>
                         </ul>
                     </div>
-                </div>
-                <div>
-                    <div class="mega-title">Find Out More</div>
-                    <ul>
-                        <li><a href="page.html?title=Careers">Careers</a></li>
-                        <li><a href="page.html?title=Newsroom">News</a></li>
-                        <li><a href="page.html?title=Contact%20Us">Contact Us</a></li>
-                    </ul>
+                    <div class="find-inline">
+                        <div class="mega-title">Find Out More</div>
+                        <ul>
+                            <li><a href="careers.html">Careers</a></li>
+                            <li><a href="news.html">News</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </div>
@@ -79,14 +68,14 @@
                             <li><a href="page.html?title=Import%20%26%20Export">Import &amp; Export</a></li>
                         </ul>
                     </div>
-                </div>
-                <div>
-                    <div class="mega-title">Find Out More</div>
-                    <ul>
-                        <li><a href="page.html?title=Careers">Careers</a></li>
-                        <li><a href="page.html?title=Newsroom">News</a></li>
-                        <li><a href="page.html?title=Contact%20Us">Contact Us</a></li>
-                    </ul>
+                    <div class="find-inline">
+                        <div class="mega-title">Find Out More</div>
+                        <ul>
+                            <li><a href="careers.html">Careers</a></li>
+                            <li><a href="news.html">News</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </div>
@@ -94,7 +83,7 @@
     <main>
         <section class="hero hero--static">
           <picture>
-            <img src="assets/hero-background.jpg" alt="Investing with vision">
+            <img src="assets/images/Skyline-hero.webp" alt="City skyline">
           </picture>
           <div class="hero-content">
             <h2>Investing with vision, powering growth</h2>
@@ -105,9 +94,9 @@
           <div class="split-inner">
             <div class="split-media">
               <div class="media-grid">
-                <img src="assets/hero-background.jpg" alt="Gallery image 1">
-                <img src="assets/hero-background.jpg" alt="Gallery image 2">
-                <img src="assets/hero-background.jpg" alt="Gallery image 3">
+                <img src="assets/images/Team.webp" alt="Team collaboration">
+                <img src="assets/images/Lobby.webp" alt="Office lobby">
+                <img src="assets/images/investing.webp" alt="Architecture detail">
               </div>
             </div>
             <div class="content">
@@ -136,9 +125,9 @@
             </div>
             <div class="split-media">
               <div class="media-grid">
-                <img src="assets/hero-background.jpg" alt="Purpose image 1">
-                <img src="assets/hero-background.jpg" alt="Purpose image 2">
-                <img src="assets/hero-background.jpg" alt="Purpose image 3">
+                <img src="assets/images/modern-equipped-computer-lab.webp" alt="Technology lab">
+                <img src="assets/images/Analytics.webp" alt="Analytics">
+                <img src="assets/images/Automation.webp" alt="Automation">
               </div>
             </div>
           </div>
@@ -189,10 +178,10 @@
           </div>
           <div>
             <div class="footer-title">Find Out More</div>
-            <ul class="footer-links">
-              <li><a href="page.html?title=Careers">Careers</a></li>
-              <li><a href="page.html?title=Newsroom">News</a></li>
-              <li><a href="page.html?title=Contact%20Us">Contact Us</a></li>
+                        <ul class="footer-links">
+              <li><a href="careers.html">Careers</a></li>
+              <li><a href="news.html">News</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
             </ul>
           </div>
           <div>

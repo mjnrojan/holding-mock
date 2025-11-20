@@ -22,7 +22,6 @@ document.addEventListener('DOMContentLoaded', () => {
     img.alt = item.name + ' logo'
     const name = document.createElement('div')
     name.className = 'brand-name'
-    name.textContent = item.name
     el.appendChild(img)
     el.appendChild(name)
     track.appendChild(el)
@@ -93,12 +92,19 @@ document.addEventListener('DOMContentLoaded', () => {
   prevBtn.addEventListener('click', () => { prev(); reset() })
   nextBtn.addEventListener('click', () => { next(); reset() })
 
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
   root.addEventListener('mouseenter', () => clearInterval(timer))
-  root.addEventListener('mouseleave', reset)
+  root.addEventListener('mouseleave', () => { if (!prefersReduced) reset() })
+  root.addEventListener('touchstart', () => clearInterval(timer))
+  root.addEventListener('touchend', () => { if (!prefersReduced) reset() })
 
   measure()
   render(true)
-  reset()
+  if (!prefersReduced) reset()
 
   window.addEventListener('resize', () => { measure(); render(true) })
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) clearInterval(timer)
+    else if (!prefersReduced) reset()
+  })
 })
